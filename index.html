@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+        <title>Basketball Scoreboard</title>
+
+        <link rel="stylesheet" href="src/styles/index.css">
+        <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="app">
+
+            <div class="scoreboard">
+                <h1>HOME</h1>
+                <h2 id="home-score">0</h2>
+
+                <div class="increment-section">
+                    <button onclick="increment1PointH()">+1</button>
+                    <button onclick="increment2PointH()">+2</button>
+                    <button onclick="increment3PointH()">+3</button>
+                </div>
+            </div>
+
+            <button id="newgame-btn" onclick="resetScore()">New Game</button>
+
+            <div class="scoreboard">
+                <h1>GUEST</h1>
+                <h2 id="guest-score">0</h2>
+
+                <div class="increment-section">
+                    <button onclick="increment1PointG()">+1</button>
+                    <button onclick="increment2PointG()">+2</button>
+                    <button onclick="increment3PointG()">+3</button>
+                </div>
+            </div>
+
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>

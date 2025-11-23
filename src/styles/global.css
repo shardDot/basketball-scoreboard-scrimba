@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    src: url(/src/fonts/CursedTimerUlil-Aznm.ttf);
+    font-family: 'Cursed Timer';
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: 'Outfit';
+    background-color: #F3F4F6;
+}
